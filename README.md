@@ -1,4 +1,3 @@
 # Endfield Industries
-<img width="504" height="65" alt="image" src="https://github.com/user-attachments/assets/938588a4-a988-4da5-9e3e-5d07c2a792de" />
 
-⑦⑧怎么真有人来赤这个没完工的mod
+原游戏中武陵已完结，计划重启对该模组的更新+翻译键修正
